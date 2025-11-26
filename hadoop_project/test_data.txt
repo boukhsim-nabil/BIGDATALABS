@@ -1,0 +1,4 @@
+Ceci est un fichier de test pour Hadoop
+Ligne 1: Données de test
+Ligne 2: Analyse Big Data
+Ligne 3: TP Lab1 HDFS
